@@ -1,6 +1,6 @@
-## 🏗️ Setup Inicial
+# 🏗️ Setup Inicial
 
-### Estrutura do projeto
+## Estrutura do projeto
 ```
 .
 ├── .git/
@@ -21,7 +21,7 @@
         └── (módulos)
 ```
 
-### Versionamento e Branches
+## Versionamento e Branches
 
 - Versão inicial: 1.0.0
 - Branch principal: `main` (produção)
